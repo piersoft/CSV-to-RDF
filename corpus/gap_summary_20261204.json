@@ -1,0 +1,166 @@
+{
+  "generated_at": "2026-12-04T03:55:39.608138Z",
+  "target": 2000,
+  "total_attempted": 1310,
+  "total_ok": 1058,
+  "errors": {
+    "http_410": 10,
+    "http_404": 5,
+    "file_too_large": 92,
+    "url_error": 106,
+    "http_401": 5,
+    "http_502": 3,
+    "error_The read operation timed out": 10,
+    "http_429": 1,
+    "http_500": 6,
+    "http_503": 1,
+    "http_403": 13
+  },
+  "by_tier": {
+    "Agenzie": 419,
+    "Comuni": 453,
+    "Regioni": 184,
+    "Ministeri": 2
+  },
+  "by_theme": {
+    "AGRI": 82,
+    "ECON": 64,
+    "EDUC": 71,
+    "ENER": 77,
+    "ENVI": 81,
+    "GOVE": 63,
+    "HEAL": 104,
+    "INTR": 50,
+    "JUST": 86,
+    "REGI": 72,
+    "SOCI": 72,
+    "TECH": 81,
+    "TRAN": 69,
+    "OP_DATPRO": 86
+  },
+  "encodings": {
+    "ascii": 560,
+    "utf-8": 379,
+    "utf-8-bom": 26,
+    "Windows-1252": 28,
+    "iso8859-15": 15,
+    "cp424": 3,
+    "unknown": 35,
+    "cp437": 6,
+    "iso8859-3": 2,
+    "UTF-16": 1,
+    "MacRoman": 1,
+    "utf-16-be": 1,
+    "Windows-1257": 1
+  },
+  "separators": {
+    "\t": 17,
+    ";": 677,
+    ",": 352,
+    "|": 12
+  },
+  "anomalies": {
+    "windows_lineend": {
+      "count": 655,
+      "pct": 61.9
+    },
+    "header_not_row1": {
+      "count": 174,
+      "pct": 16.4
+    },
+    "total_rows": {
+      "count": 96,
+      "pct": 9.1
+    },
+    "non_utf8": {
+      "count": 93,
+      "pct": 8.8
+    },
+    "mixed_types": {
+      "count": 89,
+      "pct": 8.4
+    },
+    "date_italian": {
+      "count": 49,
+      "pct": 4.6
+    },
+    "bool_italian": {
+      "count": 47,
+      "pct": 4.4
+    },
+    "empty_columns": {
+      "count": 38,
+      "pct": 3.6
+    },
+    "utf8_bom": {
+      "count": 26,
+      "pct": 2.5
+    },
+    "mixed_separator": {
+      "count": 12,
+      "pct": 1.1
+    },
+    "coordinates_dms": {
+      "count": 1,
+      "pct": 0.1
+    }
+  },
+  "onto_detected": {
+    "QB": {
+      "count": 812,
+      "pct": 76.7
+    },
+    "CLV": {
+      "count": 333,
+      "pct": 31.5
+    },
+    "TI": {
+      "count": 245,
+      "pct": 23.2
+    },
+    "POI": {
+      "count": 109,
+      "pct": 10.3
+    },
+    "PublicOrg": {
+      "count": 97,
+      "pct": 9.2
+    },
+    "Cultural-ON-eventi": {
+      "count": 72,
+      "pct": 6.8
+    },
+    "ACCO": {
+      "count": 64,
+      "pct": 6.0
+    },
+    "CPV": {
+      "count": 53,
+      "pct": 5.0
+    },
+    "CPSV": {
+      "count": 41,
+      "pct": 3.9
+    },
+    "SMAPIT": {
+      "count": 38,
+      "pct": 3.6
+    },
+    "COV-AP_IT": {
+      "count": 18,
+      "pct": 1.7
+    },
+    "GTFS": {
+      "count": 13,
+      "pct": 1.2
+    },
+    "IoT-AP_IT": {
+      "count": 12,
+      "pct": 1.1
+    },
+    "Cultural-ON": {
+      "count": 4,
+      "pct": 0.4
+    }
+  }
+}
